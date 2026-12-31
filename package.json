@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-twitter-x-user-info-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape X (Twitter) user profiles by username, user ID or URL, plus their followers and following. Get follower counts, bio, location, website, emails from bios and verified status. No login.",
 	"keywords": [
 		"n8n-community-node-package",
